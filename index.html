@@ -20,13 +20,9 @@
   --border: rgba(255,255,255,.09);
 }
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
-html {
-  scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
@@ -52,7 +48,6 @@ header {
   gap: 12px;
   font-size: 21px;
   font-weight: bold;
-  letter-spacing: .5px;
 }
 
 .brand img {
@@ -69,9 +64,7 @@ nav a {
   font-size: 14px;
 }
 
-nav a:hover {
-  color: white;
-}
+nav a:hover { color: white; }
 
 main {
   width: min(1100px, 90%);
@@ -88,7 +81,6 @@ main {
   height: 105px;
   object-fit: contain;
   margin-bottom: 20px;
-  filter: drop-shadow(0 0 25px rgba(53,213,232,.2));
 }
 
 .tag {
@@ -262,8 +254,6 @@ footer {
   font-size: 13px;
 }
 
-/* Páginas internas */
-
 .details {
   display: none;
   max-width: 760px;
@@ -327,9 +317,7 @@ footer {
   margin-bottom: 7px;
 }
 
-.info strong {
-  font-size: 14px;
-}
+.info strong { font-size: 14px; }
 
 .timer {
   color: var(--cyan);
@@ -337,9 +325,7 @@ footer {
   font-weight: bold;
 }
 
-.download-ready {
-  display: none;
-}
+.download-ready { display: none; }
 
 .notice {
   color: var(--muted);
@@ -348,45 +334,18 @@ footer {
 }
 
 @media (max-width: 700px) {
-  header {
-    padding: 12px 5%;
-  }
-
-  nav a {
-    margin-left: 10px;
-    font-size: 12px;
-  }
-
-  .hero {
-    padding-top: 70px;
-  }
-
-  .downloads,
-  .features {
-    grid-template-columns: 1fr;
-  }
-
-  .download-card p {
-    min-height: auto;
-  }
-
-  .detail-card {
-    padding: 25px 18px;
-  }
-
-  .info-grid {
-    grid-template-columns: 1fr 1fr;
-  }
+  header { padding: 12px 5%; }
+  nav a { margin-left: 10px; font-size: 12px; }
+  .hero { padding-top: 70px; }
+  .downloads, .features { grid-template-columns: 1fr; }
+  .download-card p { min-height: auto; }
+  .detail-card { padding: 25px 18px; }
+  .info-grid { grid-template-columns: 1fr 1fr; }
 }
 
 @media (max-width: 380px) {
-  nav a {
-    margin-left: 5px;
-  }
-
-  .info-grid {
-    grid-template-columns: 1fr;
-  }
+  nav a { margin-left: 5px; }
+  .info-grid { grid-template-columns: 1fr; }
 }
 </style>
 </head>
@@ -414,8 +373,7 @@ footer {
 
     <div class="tag">CONECTE. ESPELHE. EXPANDA.</div>
 
-    <h1>
-      Suas telas.<br>
+    <h1>Suas telas.<br>
       <span class="gradient">Sem limites.</span>
     </h1>
 
@@ -429,7 +387,6 @@ footer {
 
   <section id="downloads">
     <h2 class="section-title">Baixe o ScreenDex</h2>
-
     <p class="section-subtitle">
       Escolha a versão compatível com seu dispositivo.
     </p>
@@ -475,34 +432,25 @@ footer {
 
   <section>
     <h2 class="section-title">Conecte seus dispositivos</h2>
-
     <p class="section-subtitle">
       Uma experiência prática para ampliar suas possibilidades.
     </p>
 
     <div class="features">
-
       <div class="feature">
         <strong>📡 Conexão Wi-Fi</strong>
-        <p>
-          Conecte seus dispositivos por meio de uma rede sem fio.
-        </p>
+        <p>Conecte seus dispositivos por meio de uma rede sem fio.</p>
       </div>
 
       <div class="feature">
         <strong>🔌 Conexão USB</strong>
-        <p>
-          Utilize uma conexão por cabo quando compatível.
-        </p>
+        <p>Utilize uma conexão por cabo quando compatível.</p>
       </div>
 
       <div class="feature">
         <strong>🖥️ Segunda tela</strong>
-        <p>
-          Use seu celular como tela adicional do computador.
-        </p>
+        <p>Use seu celular como tela adicional do computador.</p>
       </div>
-
     </div>
   </section>
 
@@ -549,7 +497,6 @@ footer {
     </p>
 
     <div class="info-grid">
-
       <div class="info">
         <small>Versão</small>
         <strong>1.0.0</strong>
@@ -574,7 +521,6 @@ footer {
         <small>Conexão</small>
         <strong>Wi-Fi e USB</strong>
       </div>
-
     </div>
 
     <div class="timer" id="apkTimer">
@@ -595,7 +541,7 @@ footer {
   </div>
 </section>
 
-<!-- DETALHES EXE -->
+<!-- DETALHES WINDOWS -->
 
 <section class="details" id="exe">
 
@@ -621,7 +567,6 @@ footer {
     </p>
 
     <div class="info-grid">
-
       <div class="info">
         <small>Versão</small>
         <strong>1.0.0</strong>
@@ -646,7 +591,6 @@ footer {
         <small>Conexão</small>
         <strong>Wi-Fi e USB</strong>
       </div>
-
     </div>
 
     <div class="timer" id="exeTimer">
@@ -655,13 +599,14 @@ footer {
 
     <a class="primary-btn download-ready"
        id="exeDownload"
-       href="ScreenDex%20Setup.exe"
-       download>
-      Baixar agora ↓
+       href="https://www.mediafire.com/file/24uvazu0c3n3o6m/ScreenDex+Setup.exe/file"
+       target="_blank"
+       rel="noopener">
+      Baixar no MediaFire ↓
     </a>
 
     <p class="notice">
-      Download do instalador ScreenDex Desktop.
+      Você será direcionado ao MediaFire para baixar o instalador Windows.
     </p>
 
   </div>
