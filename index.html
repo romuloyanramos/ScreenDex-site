@@ -20,7 +20,13 @@
   --border: rgba(255,255,255,.09);
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   margin: 0;
@@ -31,13 +37,13 @@ body {
 }
 
 header {
-  height: 76px;
-  padding: 0 7%;
+  min-height: 76px;
+  padding: 12px 7%;
   display: flex;
   align-items: center;
   justify-content: space-between;
   border-bottom: 1px solid var(--border);
-  background: rgba(8,13,25,.8);
+  background: rgba(8,13,25,.9);
 }
 
 .brand {
@@ -63,7 +69,9 @@ nav a {
   font-size: 14px;
 }
 
-nav a:hover { color: white; }
+nav a:hover {
+  color: white;
+}
 
 main {
   width: min(1100px, 90%);
@@ -149,14 +157,21 @@ h1 {
 }
 
 .card-icon {
-  width: 65px;
-  height: 65px;
+  width: 75px;
+  height: 75px;
   border-radius: 17px;
   display: grid;
   place-items: center;
   background: rgba(67,136,255,.13);
-  font-size: 32px;
   margin-bottom: 22px;
+  overflow: hidden;
+}
+
+.card-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 8px;
 }
 
 .download-card h3 {
@@ -312,7 +327,9 @@ footer {
   margin-bottom: 7px;
 }
 
-.info strong { font-size: 14px; }
+.info strong {
+  font-size: 14px;
+}
 
 .timer {
   color: var(--cyan);
@@ -331,18 +348,45 @@ footer {
 }
 
 @media (max-width: 700px) {
-  header { padding: 0 5%; }
-  nav a { margin-left: 10px; font-size: 12px; }
-  .hero { padding-top: 70px; }
-  .downloads, .features { grid-template-columns: 1fr; }
-  .download-card p { min-height: auto; }
-  .detail-card { padding: 25px 18px; }
-  .info-grid { grid-template-columns: 1fr 1fr; }
+  header {
+    padding: 12px 5%;
+  }
+
+  nav a {
+    margin-left: 10px;
+    font-size: 12px;
+  }
+
+  .hero {
+    padding-top: 70px;
+  }
+
+  .downloads,
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .download-card p {
+    min-height: auto;
+  }
+
+  .detail-card {
+    padding: 25px 18px;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr 1fr;
+  }
 }
 
 @media (max-width: 380px) {
-  nav a { margin-left: 5px; }
-  .info-grid { grid-template-columns: 1fr; }
+  nav a {
+    margin-left: 5px;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
 }
 </style>
 </head>
@@ -370,7 +414,10 @@ footer {
 
     <div class="tag">CONECTE. ESPELHE. EXPANDA.</div>
 
-    <h1>Suas telas.<br><span class="gradient">Sem limites.</span></h1>
+    <h1>
+      Suas telas.<br>
+      <span class="gradient">Sem limites.</span>
+    </h1>
 
     <p>
       O ScreenDex é uma solução de espelhamento de tela e segundo monitor
@@ -382,6 +429,7 @@ footer {
 
   <section id="downloads">
     <h2 class="section-title">Baixe o ScreenDex</h2>
+
     <p class="section-subtitle">
       Escolha a versão compatível com seu dispositivo.
     </p>
@@ -389,24 +437,34 @@ footer {
     <div class="downloads">
 
       <article class="download-card">
-        <div class="card-icon">📱</div>
+        <div class="card-icon">
+          <img src="logo.png" alt="Logo ScreenDex">
+        </div>
+
         <h3>ScreenDex Mobile</h3>
+
         <p>
           Aplicativo para Android. Conecte seu celular ao computador,
           compartilhe sua tela e aproveite os recursos do ScreenDex.
         </p>
+
         <button class="primary-btn" onclick="openDetails('apk')">
           Ver aplicativo Android →
         </button>
       </article>
 
       <article class="download-card">
-        <div class="card-icon">💻</div>
+        <div class="card-icon">
+          <img src="logo.png" alt="Logo ScreenDex">
+        </div>
+
         <h3>ScreenDex Desktop</h3>
+
         <p>
           Versão para Windows. Conecte dispositivos Android,
           visualize telas e amplie suas possibilidades de uso.
         </p>
+
         <button class="primary-btn" onclick="openDetails('exe')">
           Ver aplicativo Windows →
         </button>
@@ -417,37 +475,49 @@ footer {
 
   <section>
     <h2 class="section-title">Conecte seus dispositivos</h2>
+
     <p class="section-subtitle">
       Uma experiência prática para ampliar suas possibilidades.
     </p>
 
     <div class="features">
+
       <div class="feature">
         <strong>📡 Conexão Wi-Fi</strong>
-        <p>Conecte seus dispositivos por meio de uma rede sem fio.</p>
+        <p>
+          Conecte seus dispositivos por meio de uma rede sem fio.
+        </p>
       </div>
 
       <div class="feature">
         <strong>🔌 Conexão USB</strong>
-        <p>Utilize uma conexão por cabo quando compatível.</p>
+        <p>
+          Utilize uma conexão por cabo quando compatível.
+        </p>
       </div>
 
       <div class="feature">
         <strong>🖥️ Segunda tela</strong>
-        <p>Use seu celular como tela adicional do computador.</p>
+        <p>
+          Use seu celular como tela adicional do computador.
+        </p>
       </div>
+
     </div>
   </section>
 
   <section class="contact">
     <h2>Encontrou algum bug?</h2>
+
     <p>
       Encontrou um problema ou tem alguma sugestão para melhorar
       o ScreenDex? Entre em contato e nos conte!
     </p>
+
     <a class="primary-btn"
        href="https://wa.me/5538999009888?text=Ol%C3%A1!%20Encontrei%20um%20problema%20no%20ScreenDex."
-       target="_blank" rel="noopener">
+       target="_blank"
+       rel="noopener">
       Enviar mensagem
     </a>
   </section>
@@ -457,12 +527,17 @@ footer {
 <!-- DETALHES APK -->
 
 <section class="details" id="apk">
-  <a href="#downloads" class="back" onclick="showHome()">← Voltar para o início</a>
+
+  <a href="#downloads" class="back" onclick="showHome()">
+    ← Voltar para o início
+  </a>
 
   <div class="detail-card">
+
     <img src="logo.png" class="app-picture" alt="ScreenDex Mobile">
 
     <div class="tag">ANDROID</div>
+
     <h1>ScreenDex Mobile</h1>
 
     <p class="description">
@@ -474,26 +549,32 @@ footer {
     </p>
 
     <div class="info-grid">
+
       <div class="info">
         <small>Versão</small>
         <strong>1.0.0</strong>
       </div>
+
       <div class="info">
         <small>Tamanho</small>
         <strong>20 MB</strong>
       </div>
+
       <div class="info">
         <small>Formato</small>
         <strong>APK</strong>
       </div>
+
       <div class="info">
         <small>Compatibilidade</small>
         <strong>Android 10+</strong>
       </div>
+
       <div class="info">
         <small>Conexão</small>
         <strong>Wi-Fi e USB</strong>
       </div>
+
     </div>
 
     <div class="timer" id="apkTimer">
@@ -501,23 +582,33 @@ footer {
     </div>
 
     <a class="primary-btn download-ready"
-       id="apkDownload" href="ScreenDex.apk" download>
+       id="apkDownload"
+       href="ScreenDex.apk"
+       download>
       Baixar agora ↓
     </a>
 
-    <p class="notice">Download do instalador ScreenDex Mobile.</p>
+    <p class="notice">
+      Download do instalador ScreenDex Mobile.
+    </p>
+
   </div>
 </section>
 
 <!-- DETALHES EXE -->
 
 <section class="details" id="exe">
-  <a href="#downloads" class="back" onclick="showHome()">← Voltar para o início</a>
+
+  <a href="#downloads" class="back" onclick="showHome()">
+    ← Voltar para o início
+  </a>
 
   <div class="detail-card">
+
     <img src="logo.png" class="app-picture" alt="ScreenDex Desktop">
 
     <div class="tag">WINDOWS</div>
+
     <h1>ScreenDex Desktop</h1>
 
     <p class="description">
@@ -530,26 +621,32 @@ footer {
     </p>
 
     <div class="info-grid">
+
       <div class="info">
         <small>Versão</small>
         <strong>1.0.0</strong>
       </div>
+
       <div class="info">
         <small>Tamanho</small>
         <strong>79 MB</strong>
       </div>
+
       <div class="info">
         <small>Formato</small>
         <strong>EXE</strong>
       </div>
+
       <div class="info">
         <small>Compatibilidade</small>
         <strong>Windows 10 e 11</strong>
       </div>
+
       <div class="info">
         <small>Conexão</small>
         <strong>Wi-Fi e USB</strong>
       </div>
+
     </div>
 
     <div class="timer" id="exeTimer">
@@ -557,11 +654,16 @@ footer {
     </div>
 
     <a class="primary-btn download-ready"
-       id="exeDownload" href="ScreenDex.exe" download>
+       id="exeDownload"
+       href="ScreenDex%20Setup.exe"
+       download>
       Baixar agora ↓
     </a>
 
-    <p class="notice">Download do instalador ScreenDex Desktop.</p>
+    <p class="notice">
+      Download do instalador ScreenDex Desktop.
+    </p>
+
   </div>
 </section>
 
@@ -601,8 +703,10 @@ function openDetails(type) {
   download.style.display = "none";
 
   let seconds = 5;
+
   timer.style.display = "block";
-  timer.textContent = "Aguarde " + seconds +
+  timer.textContent =
+    "Aguarde " + seconds +
     " segundos para liberar o download...";
 
   if (countdownInterval) {
@@ -613,7 +717,8 @@ function openDetails(type) {
     seconds--;
 
     if (seconds > 0) {
-      timer.textContent = "Aguarde " + seconds +
+      timer.textContent =
+        "Aguarde " + seconds +
         " segundos para liberar o download...";
     } else {
       clearInterval(countdownInterval);
